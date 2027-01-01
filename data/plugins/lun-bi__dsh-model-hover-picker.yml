@@ -1,0 +1,6 @@
+url: https://github.com/lun-bi/dsh-model-hover-picker
+name: lun-bi/dsh-model-hover-picker
+category: ui
+description:
+  en: Collapses provider groups in the DSH model menu and flies out a provider's models on hover, with a display manager to hide or restore providers and models.
+  zh: 折叠 DSH 模型菜单中的厂商分组，悬停厂商即在左侧浮出模型，并提供显示管理以隐藏或恢复厂商与单个模型。
